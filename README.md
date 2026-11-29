@@ -2,7 +2,7 @@
 
 A review collector and an operations dashboard for four Azzurro Hotels properties in Sydney. The dashboard is built for non-technical operations staff. It answers three questions: *how are we doing this week, which property needs attention, and what are guests complaining about?*
 
-- **Live demo:** _<add Netlify URL>_
+- **Live demo:** https://azzurro-review-insights.netlify.app
 - **Sample data:** [`data/reviews.csv`](data/reviews.csv) (opens in Excel) and [`web/public/data/reviews.json`](web/public/data/reviews.json) (what the dashboard reads)
 
 | Property | Booking.com page |
