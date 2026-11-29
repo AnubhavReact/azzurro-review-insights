@@ -1,0 +1,18 @@
+{
+  "name": "azzurro-review-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Collects public Booking.com reviews for Azzurro Hotels properties into SQLite.",
+  "scripts": {
+    "scrape": "node src/scrape.mjs",
+    "scrape:full": "node src/scrape.mjs --full",
+    "export": "node src/export.mjs",
+    "update": "node src/scrape.mjs && node src/export.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "playwright": "1.48.2"
+  }
+}
